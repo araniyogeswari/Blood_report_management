@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Customer Management System</h1>
+        <p class="subtitle">Manage your customer records</p>
+
+        <div class="form-container">
+            <h2 id="formTitle">Add Customer</h2>
+
+            <form id="customerForm">
+                <input type="number" id="customerId" placeholder="Customer ID" required>
+                <input type="text" id="customerName" placeholder="Customer Name" required>
+                <input type="email" id="email" placeholder="Email" required>
+                <input type="text" id="phone" placeholder="Phone Number" required>
+                <input type="text" id="city" placeholder="City" required>
+                <input type="text" id="address" placeholder="Address" required>
+
+                <select id="customerType" required>
+                    <option value="">Select Customer Type</option>
+                    <option value="Regular">Regular</option>
+                    <option value="Premium">Premium</option>
+                    <option value="VIP">VIP</option>
+                </select>
+
+                <div class="buttons">
+                    <button type="submit" id="submitBtn">Add Customer</button>
+                    <button type="button" class="reset-btn" onclick="resetForm()">Clear</button>
+                </div>
+            </form>
+        </div>
+
+        <div class="table-container">
+            <h2>Customer Details</h2>
+
+            <div class="search-box">
+                <input type="number" id="searchId" placeholder="Search by Customer ID">
+                <button onclick="searchCustomer()">Search</button>
+                <button onclick="getCustomers()">Show All</button>
+            </div>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Phone</th>
+                            <th>City</th>
+                            <th>Address</th>
+                            <th>Type</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="customerTable">
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
