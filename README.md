@@ -1,5 +1,2 @@
 ﻿# Blood_report_management
 <img width="1920" height="1080" alt="Screenshot 2026-12-05 123358" src="https://github.com/user-attachments/assets/fbea0103-ff86-4142-946d-f2355a556659" />
-<img width="1920" height="1080" alt="Screenshot 2026-12-05 122156" src="https://github.com/user-attachments/assets/8da82321-48bf-4e94-b9d3-2cb6ebb8abc3" />
-<img width="1920" height="1080" alt="Screenshot 2026-12-05 122035" src="https://github.com/user-attachments/assets/c7409b57-0e8b-442e-80ac-7030485c56d3" />
-<img width="1920" height="1080" alt="Screenshot 2026-12-05 121933" src="https://github.com/user-attachments/assets/73d257a7-c2bc-430d-ba1a-ff136235fe05" />
