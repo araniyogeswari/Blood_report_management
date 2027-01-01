@@ -1,34 +1,23 @@
-
 package com.example.customer.Model;
-
 import jakarta.persistence.*;
-
 @Entity
 @Table(name = "Customer")
 public class Customer {
-
     @Id
     @Column(name = "customerId")
     private Long customerId;
-
     @Column(name = "customerName")
     private String customerName;
-
     @Column(name = "email", unique = true)
     private String email;
-
     @Column(name = "phone")
     private String phone;
-
     @Column(name = "city")
     private String city;
-
     @Column(name = "address")
     private String address;
-
     @Column(name = "customerType")
     private String customerType;
-
     public Customer() {
     }
 
